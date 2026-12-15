@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حمّل تطبيق طارة</title>
+<meta name="description" content="كل حاجة عن عربيتك فى مكان واحد: الصيانة والبنزين والمصاريف والرخص. من غير حساب.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="رخصة عربيتك بتخلص إمتى؟">
+<meta property="og:description" content="طارة بتفكّرك قبلها: الرخصة والتأمين والصيانة">
+<meta property="og:url" content="https://tara-eg.github.io/">
+<meta property="og:image" content="https://tara-eg.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="icon.png">
+<script>
+var STORES = {
+  ios: 'https://apps.apple.com/app/id6837972515',
+  android: 'https://play.google.com/store/apps/details?id=com.digitalyard.tara'
+};
+// An iPad calls itself a Mac; only its touch screen gives it away.
+function storeFor(ua, touchPoints) {
+  if (/android/i.test(ua)) return 'android';
+  if (/iphone|ipad|ipod/i.test(ua)) return 'ios';
+  if (/macintosh/i.test(ua) && touchPoints > 1) return 'ios';
+  return null;
+}
+if (typeof window !== 'undefined' && !/[?&]stay/.test(location.search)) {
+  var s = storeFor(navigator.userAgent, navigator.maxTouchPoints || 0);
+  if (s) location.replace(STORES[s]);
+}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+ font-family:system-ui,"Segoe UI",Tahoma,sans-serif;color:#fff;background:linear-gradient(#3f78ee,#0f3fae);text-align:center}
+main{width:100%;max-width:380px}
+img{width:112px;height:112px;border-radius:26px}
+h1{font-size:36px;margin:18px 0 6px}
+p{font-size:18px;line-height:1.6;margin:0 0 28px}
+a{display:block;background:#fff;color:#0f3fae;text-decoration:none;font-size:19px;font-weight:700;padding:16px;border-radius:16px;margin-bottom:14px}
+a:focus-visible{outline:3px solid #ffd54a;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<img src="icon.png" alt="">
+<h1>طارة</h1>
+<p>كل حاجة عن عربيتك فى مكان واحد</p>
+<a href="https://apps.apple.com/app/id6837972515">حمّل للآيفون</a>
+<a href="https://play.google.com/store/apps/details?id=com.digitalyard.tara">حمّل للأندرويد</a>
+</main>
+</body>
+</html>
